@@ -40,7 +40,7 @@ export default function Hero() {
 
                <button className="flex-1 md:flex-none action-btn btn-scale-anim">
                   <a 
-                      href="/public/Nada-Mohamed-CV-ATS.pdf"
+                      href="/Nada-Mohamed-CV-ATS.pdf"
                       target="_blank"
                       rel="noopener noreferrer" 
                       >
