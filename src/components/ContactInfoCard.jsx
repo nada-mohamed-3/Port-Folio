@@ -21,7 +21,7 @@ export default function ContactInfoCard({icon, text, link}) {
               )
               :
               (
-                  <p className="text-secondary text-xs md:text-sm">{text}</p>
+                  <span className="text-secondary text-xs md:text-sm">{text}</span>
               )
          }
         </p>
