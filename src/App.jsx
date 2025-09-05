@@ -16,7 +16,7 @@ export default function App() {
       <AboutMe/>
       <MyProjects/>
       <ContactMe/>
-      <Footer/>
+      {/* <Footer/> */}
       <Toaster position="top-right" reverseOrder={false} />
     </div>
   )
